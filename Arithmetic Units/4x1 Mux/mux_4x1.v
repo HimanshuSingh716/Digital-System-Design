@@ -7,7 +7,6 @@ module mux_4x1 (
     output wire y
 );
 
-    // Hardware logic
     assign y = sel[1] ? (sel[0] ? i3 : i2) : (sel[0] ? i1 : i0);
 
 endmodule

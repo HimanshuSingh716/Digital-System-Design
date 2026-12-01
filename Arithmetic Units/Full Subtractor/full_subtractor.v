@@ -6,8 +6,7 @@ module full_subtractor (
     output wire borrow
 );
 
-    // Hardware logic
-    assign diff = a ^ b ^ bin;              // XOR operation
-    assign borrow = (~a & b) | (~(a ^ b) & bin); // borrow out
+    assign diff = a ^ b ^ bin;
+    assign borrow = (~a & b) | (~(a ^ b) & bin);
 
 endmodule

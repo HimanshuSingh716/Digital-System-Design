@@ -5,8 +5,7 @@ module half_subtractor (
     output wire borrow
 );
 
-    // Hardware logic
-    assign diff = a ^ b;   // XOR operation
-    assign borrow = ~a & b; // borrow out
+    assign diff = a ^ b;
+    assign borrow = ~a & b;
 
 endmodule
